@@ -111,6 +111,6 @@ docker run --env-file .env -v turnpike-data:/app/data -v ./cookies.txt:/app/cook
 Or pull from GHCR:
 
 ```bash
-docker pull ghcr.io/zernico/turnpike:latest
-docker run --env-file .env -v turnpike-data:/app/data ghcr.io/zernico/turnpike:latest
+docker pull ghcr.io/byzeni/turnpike:latest
+docker run --env-file .env -v turnpike-data:/app/data ghcr.io/byzeni/turnpike:latest
 ```
