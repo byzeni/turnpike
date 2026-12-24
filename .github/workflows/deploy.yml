@@ -7,7 +7,7 @@ on:
 
 env:
   REGISTRY: ghcr.io
-  IMAGE_NAME: zernico/turnpike
+  IMAGE_NAME: byzeni/turnpike
 
 jobs:
   check:
